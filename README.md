@@ -1,14 +1,15 @@
 <h1 align="center">
-  <a href="https://github.com/Hemant-Agrawal">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Hemant+Agrawal.;Senior+Frontend+Engineer+%E2%80%94+SDE+3.;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+AI.;Building+agents+that+ship+real+work." alt="Hemant Agrawal" />
+  <a href="https://hemant-agrawal.github.io/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Hemant+Agrawal.;SDE+3+%40+KnackLabs.;Forward+deployed+%26+AI+engineering.;Building+agents+that+ship+real+work." alt="Hemant Agrawal" />
   </a>
 </h1>
 
 <p align="center">
-  <em>Crafting interfaces that think — and agents that ship.</em>
+  <em>From problem to production: AI agents, automations and full-stack products.</em>
 </p>
 
 <p align="center">
+  <a href="https://hemant-agrawal.github.io/"><img src="https://img.shields.io/badge/Portfolio-397BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/hemant-ag"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ha.hemantagrawal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://api.whatsapp.com/send?phone=918755988217"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
@@ -20,13 +21,38 @@
 ### About
 
 ```yaml
-role:       Software Development Engineer 3 @ CAW Studios
-based-in:   Gurugram, India
-years:      5+ building front-end heavy, full-stack products
-focus:      React · Next.js · TypeScript · Tailwind · AI-powered UX
-building:   AI agents · MCP servers · agentic workflows
+role:       Software Development Engineer 3 @ KnackLabs (formerly CAW Studios)
+working-as: Mostly forward deployed, from problem to production
+based-in:   Hyderabad, India
+since:      November 2020
+focus:      AI agents · automation · React · Next.js · TypeScript · Node.js
+building:   Power trading analysis agents · hotel booking voice agent
+recognised: Emerging Leader, Q2 2026
 status:     Open to senior / staff frontend & AI-engineering roles
 ```
+
+---
+
+### Selected work
+
+| Project | What it does | Links |
+|---|---|---|
+| **WhatsApp patient onboarding** | Client automation for Dt. Sweta Agrawal with n8n and the Meta API. Cut record-keeping time by 50%. | [Case study](https://hemant-agrawal.github.io/projects/whatsapp-patient-onboarding/) |
+| **whoami-mcp** | An MCP server that lets any AI client query a professional profile. | [npm](https://www.npmjs.com/package/whoami-mcp) · [Code](https://github.com/Hemant-Agrawal/whoami-mcp) |
+| **FinanceTracker** | Turns bank emails into categorised transactions with a local LLM. | [Demo](https://finance-tracker-orpin-rho.vercel.app) · [Code](https://github.com/Hemant-Agrawal/FinanceTracker) |
+| **Homelab agent stack** | Self-hosted Claude gateway, MCP servers and n8n workflows. | [Case study](https://hemant-agrawal.github.io/projects/homelab-agent-stack/) |
+
+---
+
+### Give my profile to your AI
+
+Add it to Claude Code as an MCP server, powered by [whoami-mcp](https://github.com/Hemant-Agrawal/whoami-mcp):
+
+```bash
+claude mcp add hemant-agrawal -s user -e PROFILE_URL=https://hemant-agrawal.github.io/profile.json -- npx -y whoami-mcp
+```
+
+Or point any assistant at [llms-full.txt](https://hemant-agrawal.github.io/llms-full.txt).
 
 ---
 
@@ -69,7 +95,7 @@ I work where the **frontend meets the model** — designing UX patterns for non-
     </td>
     <td valign="top" width="50%">
       <h4>⚙️ Backend & Data</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mongodb,redis&perline=8" alt="backend" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,py,supabase,postgres,mongodb,redis&perline=8" alt="backend" />
     </td>
   </tr>
   <tr>
@@ -81,6 +107,7 @@ I work where the **frontend meets the model** — designing UX patterns for non-
         <img src="https://img.shields.io/badge/MCP-000?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
         <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
         <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
         <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
       </p>
     </td>
@@ -113,10 +140,6 @@ I work where the **frontend meets the model** — designing UX patterns for non-
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hemant-Agrawal&theme=tokyonight" alt="stats" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hemant-Agrawal&theme=tokyonight&utcOffset=5.5" alt="productive time" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemant-Agrawal&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=C9D1D9" alt="activity graph" />
 </p>
 
 ---
