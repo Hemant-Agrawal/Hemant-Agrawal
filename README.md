@@ -28,7 +28,7 @@ since:      November 2020
 focus:      AI agents · automation · React · Next.js · TypeScript · Node.js
 building:   Power trading analysis agents · hotel booking voice agent
 recognised: Emerging Leader, Q2 2026
-status:     Open to senior / staff frontend & AI-engineering roles
+status:     Open to freelance projects and full-time roles
 ```
 
 ---
@@ -37,7 +37,8 @@ status:     Open to senior / staff frontend & AI-engineering roles
 
 | Project | What it does | Links |
 |---|---|---|
-| **WhatsApp patient onboarding** | Client automation for Dt. Sweta Agrawal with n8n and the Meta API. Cut record-keeping time by 50%. | [Case study](https://hemant-agrawal.github.io/projects/whatsapp-patient-onboarding/) |
+| **Travel back office assistant** | KnackLabs client project. Staff ask in a chat, and an AI assistant connected through MCP helps fill in the long forms. | [Case study](https://hemant-agrawal.github.io/projects/travel-back-office-assistant/) |
+| **WhatsApp patient onboarding** | Client automation for Dt. Sweta Agrawal with n8n and the Meta API. Patients share their details in a chat, and the answers land in one record. | [Case study](https://hemant-agrawal.github.io/projects/whatsapp-patient-onboarding/) |
 | **whoami-mcp** | An MCP server that lets any AI client query a professional profile. | [npm](https://www.npmjs.com/package/whoami-mcp) · [Code](https://github.com/Hemant-Agrawal/whoami-mcp) |
 | **FinanceTracker** | Turns bank emails into categorised transactions with a local LLM. | [Demo](https://finance-tracker-orpin-rho.vercel.app) · [Code](https://github.com/Hemant-Agrawal/FinanceTracker) |
 | **Homelab agent stack** | Self-hosted Claude gateway, MCP servers and n8n workflows. | [Case study](https://hemant-agrawal.github.io/projects/homelab-agent-stack/) |
