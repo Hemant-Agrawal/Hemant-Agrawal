@@ -40,7 +40,7 @@ status:     Open to freelance projects and full-time roles
 | **Travel back office assistant** | KnackLabs client project. Staff ask in a chat, and an AI assistant connected through MCP helps fill in the long forms. | [Case study](https://hemant-agrawal.github.io/projects/travel-back-office-assistant/) |
 | **WhatsApp patient onboarding** | Client automation for Dt. Sweta Agrawal with n8n and the Meta API. Patients share their details in a chat, and the answers land in one record. | [Case study](https://hemant-agrawal.github.io/projects/whatsapp-patient-onboarding/) |
 | **whoami-mcp** | An MCP server that lets any AI client query a professional profile. | [npm](https://www.npmjs.com/package/whoami-mcp) · [Code](https://github.com/Hemant-Agrawal/whoami-mcp) |
-| **FinanceTracker** | Turns bank emails into categorised transactions with a local LLM. | [Demo](https://finance-tracker-orpin-rho.vercel.app) · [Code](https://github.com/Hemant-Agrawal/FinanceTracker) |
+| **RicheButler** | Self-hosted money manager for India. AI assistants can help over MCP, and bigger changes wait for your approval. | [Website](https://hemant-agrawal.github.io/RicheButler/) · [Code](https://github.com/Hemant-Agrawal/RicheButler) |
 | **Homelab agent stack** | Self-hosted Claude gateway, MCP servers and n8n workflows. | [Case study](https://hemant-agrawal.github.io/projects/homelab-agent-stack/) |
 
 ---
